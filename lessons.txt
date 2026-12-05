@@ -1,0 +1,390 @@
+はじめまして。|Hajimemashite.|Nice to meet you.
+アメリカから来ました。|Amerika kara kimashita.|I came from the United States.
+よろしくお願いします。|Yoroshiku onegai shimasu.|I look forward to working with you.
+おはようございます。|Ohayō gozaimasu.|Good morning.
+こんにちは。|Konnichiwa.|Hello.
+ありがとうございます。|Arigatō gozaimasu.|Thank you very much.
+私は大学で教えています。|Watashi wa daigaku de oshiete imasu.|I teach at a university.
+テキサスから来ました。|Tekisasu kara kimashita.|I came from Texas.
+お会いできてうれしいです。|Oai dekite ureshii desu.|I'm pleased to meet you.
+日本語を勉強しています。|Nihongo o benkyō shite imasu.|I am studying Japanese.
+まだ初心者です。|Mada shoshinsha desu.|I am still a beginner.
+ゆっくり話してください。|Yukkuri hanashite kudasai.|Please speak slowly.
+すみません。|Sumimasen.|Excuse me.
+もう一度お願いします。|Mō ichido onegai shimasu.|Once more, please.
+どうぞよろしくお願いいたします。|Dōzo yoroshiku onegai itashimasu.|I sincerely look forward to working with you.
+テキサス工科大学の准教授です。|Tekisasu kōka daigaku no junkyōju desu.|I am an associate professor at Texas Tech University.
+専門はサプライチェーン管理です。|Senmon wa sapurai chēn kanri desu.|My specialty is supply chain management.
+ビジネスを教えています。|Bijinesu o oshiete imasu.|I teach business.
+大学の教員です。|Daigaku no kyōin desu.|I am a university faculty member.
+国際ビジネスを研究しています。|Kokusai bijinesu o kenkyū shite imasu.|I research international business.
+博士号を持っています。|Hakushigō o motte imasu.|I have a doctoral degree.
+学生と一緒に学んでいます。|Gakusei to issho ni manande imasu.|I learn together with my students.
+実践的な教育を大切にしています。|Jissenteki na kyōiku o taisetsu ni shite imasu.|I value practical education.
+ケーススタディを使っています。|Kēsu sutadi o tsukatte imasu.|I use case studies.
+在庫管理を教えています。|Zaiko kanri o oshiete imasu.|I teach inventory management.
+需要予測も教えています。|Juyō yosoku mo oshiete imasu.|I also teach demand forecasting.
+業務改善を教えています。|Gyōmu kaizen o oshiete imasu.|I teach process improvement.
+学生は企業から学べます。|Gakusei wa kigyō kara manabemasu.|Students can learn from companies.
+日本の経営に関心があります。|Nihon no keiei ni kanshin ga arimasu.|I am interested in Japanese management.
+教育についてお話ししたいです。|Kyōiku ni tsuite ohanashi shitai desu.|I'd like to talk about education.
+以前、中国のトヨタと第一汽車の合弁会社で役員を務めていました。|Izen, Chūgoku no Toyota to Daiichi Kisha no gōben gaisha de yakuin o tsutomete imashita.|I previously served as an executive at a Toyota–FAW joint venture in China.
+自動車工学を学びました。|Jidōsha kōgaku o manabimashita.|I studied automotive engineering.
+経営の経験があります。|Keiei no keiken ga arimasu.|I have management experience.
+海外で働いたことがあります。|Kaigai de hataraita koto ga arimasu.|I have worked overseas.
+中国でも働きました。|Chūgoku demo hatarakimashita.|I also worked in China.
+さまざまな国で働きました。|Samazama na kuni de hatarakimashita.|I worked in various countries.
+自動車業界に詳しいです。|Jidōsha gyōkai ni kuwashii desu.|I am familiar with the automotive industry.
+現場から多くを学びました。|Genba kara ōku o manabimashita.|I learned a lot from the workplace.
+チームワークを大切にしています。|Chīmuwāku o taisetsu ni shite imasu.|I value teamwork.
+トヨタの考え方に共感しています。|Toyota no kangaekata ni kyōkan shite imasu.|I identify with Toyota's philosophy.
+経験を学生に伝えたいです。|Keiken o gakusei ni tsutaetai desu.|I want to share my experience with students.
+理論と実践を結びつけたいです。|Riron to jissen o musubitsuketai desu.|I want to connect theory and practice.
+今は大学で働いています。|Ima wa daigaku de hataraite imasu.|I now work at a university.
+日本でさらに学びたいです。|Nihon de sara ni manabitai desu.|I want to learn more in Japan.
+皆様から学べることを楽しみにしています。|Minasama kara manaberu koto o tanoshimi ni shite imasu.|I look forward to learning from you all.
+本日はありがとうございます。|Honjitsu wa arigatō gozaimasu.|Thank you for today.
+お時間をいただき、ありがとうございます。|Ojikan o itadaki, arigatō gozaimasu.|Thank you for your time.
+こちらは私の名刺です。|Kochira wa watashi no meishi desu.|Here is my business card.
+失礼します。|Shitsurei shimasu.|Excuse me (entering or leaving).
+どうぞお座りください。|Dōzo osuwari kudasai.|Please have a seat.
+お名前を伺ってもよろしいですか。|Onamae o ukagatte mo yoroshii desu ka.|May I ask your name?
+よく分かりました。|Yoku wakarimashita.|I understand well.
+とても勉強になります。|Totemo benkyō ni narimasu.|This is very educational.
+素晴らしいですね。|Subarashii desu ne.|That's wonderful.
+質問してもよろしいですか。|Shitsumon shite mo yoroshii desu ka.|May I ask a question?
+少し考えさせてください。|Sukoshi kangaesasete kudasai.|Please let me think a little.
+詳しく教えていただけますか。|Kuwashiku oshiete itadakemasu ka.|Could you explain in more detail?
+ご意見を伺いたいです。|Goiken o ukagaitai desu.|I'd like to hear your opinion.
+またお会いしたいです。|Mata oai shitai desu.|I'd like to meet again.
+今後ともよろしくお願いいたします。|Kongo tomo yoroshiku onegai itashimasu.|I look forward to our continued relationship.
+双方にとってメリットのあるプログラムを作りたいです。|Sōhō ni totte meritto no aru puroguramu o tsukuritai desu.|I hope to create a mutually beneficial program for both sides.
+大学間の連携を考えています。|Daigakukan no renkei o kangaete imasu.|I am considering inter-university collaboration.
+ぜひ協力したいです。|Zehi kyōryoku shitai desu.|I would very much like to collaborate.
+両大学にメリットがあると思います。|Ryōdaigaku ni meritto ga aru to omoimasu.|I think both universities could benefit.
+長期的な関係を築きたいです。|Chōkiteki na kankei o kizukitai desu.|I want to build a long-term relationship.
+共同プログラムを作りたいです。|Kyōdō puroguramu o tsukuritai desu.|I want to create a joint program.
+どのような可能性がありますか。|Dono yō na kanōsei ga arimasu ka.|What possibilities are there?
+一緒に計画を立てませんか。|Issho ni keikaku o tatemasen ka.|Shall we make a plan together?
+まず小さく始めたいです。|Mazu chiisaku hajimetai desu.|I'd like to start small.
+共同授業も考えています。|Kyōdō jugyō mo kangaete imasu.|I am also considering joint classes.
+企業との連携も重要です。|Kigyō to no renkei mo jūyō desu.|Collaboration with companies is also important.
+学生の学びを深めたいです。|Gakusei no manabi o fukametai desu.|I want to deepen students' learning.
+提案書をお送りしたいです。|Teiansho o ookuri shitai desu.|I'd like to send a proposal.
+ご検討いただけますか。|Gokentō itadakemasu ka.|Would you consider it?
+次のステップを相談したいです。|Tsugi no suteppu o sōdan shitai desu.|I'd like to discuss the next steps.
+学生交換を実現したいです。|Gakusei kōkan o jitsugen shitai desu.|I want to establish student exchanges.
+教員交流も進めたいです。|Kyōin kōryū mo susumetai desu.|I also want to promote faculty exchanges.
+双方向の交流を目指しています。|Sōhōkō no kōryū o mezashite imasu.|We aim for two-way exchange.
+学生を日本に送りたいです。|Gakusei o Nihon ni okuritai desu.|I want to send students to Japan.
+日本の学生を歓迎します。|Nihon no gakusei o kangei shimasu.|We welcome Japanese students.
+テキサスで学ぶ機会を作りたいです。|Tekisasu de manabu kikai o tsukuritai desu.|I want to create learning opportunities in Texas.
+短期研修を考えています。|Tanki kenshū o kangaete imasu.|I am considering short-term study programs.
+インターンシップも検討したいです。|Intānshippu mo kentō shitai desu.|I'd also like to explore internships.
+企業見学を計画したいです。|Kigyō kengaku o keikaku shitai desu.|I'd like to plan company visits.
+何人ぐらい参加できますか。|Nannin gurai sanka dekimasu ka.|About how many people can participate?
+いつがよろしいでしょうか。|Itsu ga yoroshii deshō ka.|When would be convenient?
+費用について相談したいです。|Hiyō ni tsuite sōdan shitai desu.|I'd like to discuss costs.
+学生の安全も大切です。|Gakusei no anzen mo taisetsu desu.|Student safety is also important.
+教員同士で情報を共有しましょう。|Kyōin dōshi de jōhō o kyōyū shimashō.|Let's share information among faculty.
+交流を楽しみにしています。|Kōryū o tanoshimi ni shite imasu.|I look forward to the exchange.
+トヨタ生産方式を学びたいです。|Toyota seisan hōshiki o manabitai desu.|I want to learn the Toyota Production System.
+改善に関心があります。|Kaizen ni kanshin ga arimasu.|I am interested in continuous improvement.
+現場を見学したいです。|Genba o kengaku shitai desu.|I'd like to observe the workplace.
+工場を見学できますか。|Kōjō o kengaku dekimasu ka.|May we tour the factory?
+安全第一ですね。|Anzen daiichi desu ne.|Safety comes first, doesn't it?
+どのように改善していますか。|Dono yō ni kaizen shite imasu ka.|How do you make improvements?
+ジャストインタイムについて教えてください。|Jasuto in taimu ni tsuite oshiete kudasai.|Please teach me about just-in-time.
+自働化について学びたいです。|Jidōka ni tsuite manabitai desu.|I want to learn about jidoka.
+アンドンはどう使いますか。|Andon wa dō tsukaimasu ka.|How do you use andon?
+標準作業は重要ですね。|Hyōjun sagyō wa jūyō desu ne.|Standardized work is important, isn't it?
+ムダをどう減らしますか。|Muda o dō herashimasu ka.|How do you reduce waste?
+品質をどう管理していますか。|Hinshitsu o dō kanri shite imasu ka.|How do you manage quality?
+人材育成について教えてください。|Jinzai ikusei ni tsuite oshiete kudasai.|Please tell me about people development.
+学生にもこの考え方を伝えたいです。|Gakusei ni mo kono kangaekata o tsutaetai desu.|I want to share this philosophy with students.
+貴重な経験をありがとうございます。|Kichō na keiken o arigatō gozaimasu.|Thank you for this valuable experience.
+本日はお会いできて光栄です。|Honjitsu wa oai dekite kōei desu.|It is an honor to meet you today.
+大学と企業をつなぎたいです。|Daigaku to kigyō o tsunagitai desu.|I want to connect universities and companies.
+学生に実際の現場を見せたいです。|Gakusei ni jissai no genba o misetai desu.|I want to show students real workplaces.
+研修の機会をいただけますか。|Kenshū no kikai o itadakemasu ka.|Could we have a training opportunity?
+どのような協力が可能でしょうか。|Dono yō na kyōryoku ga kanō deshō ka.|What kind of collaboration might be possible?
+皆様のご意見をお聞かせください。|Minasama no goiken o okikase kudasai.|Please share your views.
+大学に持ち帰って相談します。|Daigaku ni mochikaette sōdan shimasu.|I will take this back to my university for discussion.
+後日メールでご連絡します。|Gojitsu mēru de gorenraku shimasu.|I will contact you by email later.
+資料を共有してもよろしいですか。|Shiryō o kyōyū shite mo yoroshii desu ka.|May I share the materials?
+ぜひテキサスにもお越しください。|Zehi Tekisasu ni mo okoshi kudasai.|Please do visit us in Texas as well.
+今後の協力を楽しみにしています。|Kongo no kyōryoku o tanoshimi ni shite imasu.|I look forward to future collaboration.
+一緒に良いプログラムを作りましょう。|Issho ni yoi puroguramu o tsukurimashō.|Let's create a good program together.
+本日は大変勉強になりました。|Honjitsu wa taihen benkyō ni narimashita.|I learned a great deal today.
+温かいおもてなしに感謝します。|Atatakai omotenashi ni kansha shimasu.|I appreciate your warm hospitality.
+またお会いできる日を楽しみにしています。|Mata oai dekiru hi o tanoshimi ni shite imasu.|I look forward to the day we meet again.
+空港はどこですか。|kūkō wa doko desu ka?|Where is the airport?
+空港までお願いします。|kūkō made onegai shimasu.|To the airport, please.
+空港に行きたいです。|kūkō ni ikitai desu.|I would like to go to the airport.
+ホテルはどこですか。|hoteru wa doko desu ka?|Where is the hotel?
+ホテルまでお願いします。|hoteru made onegai shimasu.|To the hotel, please.
+ホテルに行きたいです。|hoteru ni ikitai desu.|I would like to go to the hotel.
+駅はどこですか。|eki wa doko desu ka?|Where is the station?
+駅までお願いします。|eki made onegai shimasu.|To the station, please.
+駅に行きたいです。|eki ni ikitai desu.|I would like to go to the station.
+大学はどこですか。|daigaku wa doko desu ka?|Where is the university?
+大学までお願いします。|daigaku made onegai shimasu.|To the university, please.
+大学に行きたいです。|daigaku ni ikitai desu.|I would like to go to the university.
+工場はどこですか。|kōjō wa doko desu ka?|Where is the factory?
+工場までお願いします。|kōjō made onegai shimasu.|To the factory, please.
+工場に行きたいです。|kōjō ni ikitai desu.|I would like to go to the factory.
+キャンパスについて教えていただけますか。|kyanpasu ni tsuite oshiete itadakemasu ka?|Could you tell me about the campus?
+キャンパスについてもっと知りたいです。|kyanpasu ni tsuite motto shiritai desu.|I would like to learn more about the campus.
+キャンパスについてお話しできればと思います。|kyanpasu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the campus.
+図書館について教えていただけますか。|toshokan ni tsuite oshiete itadakemasu ka?|Could you tell me about the library?
+図書館についてもっと知りたいです。|toshokan ni tsuite motto shiritai desu.|I would like to learn more about the library.
+図書館についてお話しできればと思います。|toshokan ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the library.
+教室について教えていただけますか。|kyōshitsu ni tsuite oshiete itadakemasu ka?|Could you tell me about the classroom?
+教室についてもっと知りたいです。|kyōshitsu ni tsuite motto shiritai desu.|I would like to learn more about the classroom.
+教室についてお話しできればと思います。|kyōshitsu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the classroom.
+研究室について教えていただけますか。|kenkyūshitsu ni tsuite oshiete itadakemasu ka?|Could you tell me about the research office?
+研究室についてもっと知りたいです。|kenkyūshitsu ni tsuite motto shiritai desu.|I would like to learn more about the research office.
+研究室についてお話しできればと思います。|kenkyūshitsu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the research office.
+学生食堂について教えていただけますか。|gakusei shokudō ni tsuite oshiete itadakemasu ka?|Could you tell me about the student cafeteria?
+学生食堂についてもっと知りたいです。|gakusei shokudō ni tsuite motto shiritai desu.|I would like to learn more about the student cafeteria.
+学生食堂についてお話しできればと思います。|gakusei shokudō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the student cafeteria.
+教育方法について教えていただけますか。|kyōiku hōhō ni tsuite oshiete itadakemasu ka?|Could you tell me about teaching methods?
+教育方法についてもっと知りたいです。|kyōiku hōhō ni tsuite motto shiritai desu.|I would like to learn more about teaching methods.
+教育方法についてお話しできればと思います。|kyōiku hōhō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss teaching methods.
+ケースメソッドについて教えていただけますか。|kēsu mesoddo ni tsuite oshiete itadakemasu ka?|Could you tell me about the case method?
+ケースメソッドについてもっと知りたいです。|kēsu mesoddo ni tsuite motto shiritai desu.|I would like to learn more about the case method.
+ケースメソッドについてお話しできればと思います。|kēsu mesoddo ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the case method.
+研究活動について教えていただけますか。|kenkyū katsudō ni tsuite oshiete itadakemasu ka?|Could you tell me about research activities?
+研究活動についてもっと知りたいです。|kenkyū katsudō ni tsuite motto shiritai desu.|I would like to learn more about research activities.
+研究活動についてお話しできればと思います。|kenkyū katsudō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss research activities.
+カリキュラムについて教えていただけますか。|karikyuramu ni tsuite oshiete itadakemasu ka?|Could you tell me about the curriculum?
+カリキュラムについてもっと知りたいです。|karikyuramu ni tsuite motto shiritai desu.|I would like to learn more about the curriculum.
+カリキュラムについてお話しできればと思います。|karikyuramu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the curriculum.
+実践教育について教えていただけますか。|jissen kyōiku ni tsuite oshiete itadakemasu ka?|Could you tell me about practical education?
+実践教育についてもっと知りたいです。|jissen kyōiku ni tsuite motto shiritai desu.|I would like to learn more about practical education.
+実践教育についてお話しできればと思います。|jissen kyōiku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss practical education.
+交換留学について教えていただけますか。|kōkan ryūgaku ni tsuite oshiete itadakemasu ka?|Could you tell me about student exchange?
+交換留学についてもっと知りたいです。|kōkan ryūgaku ni tsuite motto shiritai desu.|I would like to learn more about student exchange.
+交換留学についてお話しできればと思います。|kōkan ryūgaku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss student exchange.
+短期留学について教えていただけますか。|tanki ryūgaku ni tsuite oshiete itadakemasu ka?|Could you tell me about short-term study abroad?
+短期留学についてもっと知りたいです。|tanki ryūgaku ni tsuite motto shiritai desu.|I would like to learn more about short-term study abroad.
+短期留学についてお話しできればと思います。|tanki ryūgaku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss short-term study abroad.
+奨学金について教えていただけますか。|shōgakukin ni tsuite oshiete itadakemasu ka?|Could you tell me about scholarships?
+奨学金についてもっと知りたいです。|shōgakukin ni tsuite motto shiritai desu.|I would like to learn more about scholarships.
+奨学金についてお話しできればと思います。|shōgakukin ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss scholarships.
+学生支援について教えていただけますか。|gakusei shien ni tsuite oshiete itadakemasu ka?|Could you tell me about student support?
+学生支援についてもっと知りたいです。|gakusei shien ni tsuite motto shiritai desu.|I would like to learn more about student support.
+学生支援についてお話しできればと思います。|gakusei shien ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss student support.
+単位認定について教えていただけますか。|tan'i nintei ni tsuite oshiete itadakemasu ka?|Could you tell me about credit recognition?
+単位認定についてもっと知りたいです。|tan'i nintei ni tsuite motto shiritai desu.|I would like to learn more about credit recognition.
+単位認定についてお話しできればと思います。|tan'i nintei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss credit recognition.
+教員交流について教えていただけますか。|kyōin kōryū ni tsuite oshiete itadakemasu ka?|Could you tell me about faculty exchange?
+教員交流についてもっと知りたいです。|kyōin kōryū ni tsuite motto shiritai desu.|I would like to learn more about faculty exchange.
+教員交流についてお話しできればと思います。|kyōin kōryū ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss faculty exchange.
+共同研究について教えていただけますか。|kyōdō kenkyū ni tsuite oshiete itadakemasu ka?|Could you tell me about joint research?
+共同研究についてもっと知りたいです。|kyōdō kenkyū ni tsuite motto shiritai desu.|I would like to learn more about joint research.
+共同研究についてお話しできればと思います。|kyōdō kenkyū ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss joint research.
+特別講義について教えていただけますか。|tokubetsu kōgi ni tsuite oshiete itadakemasu ka?|Could you tell me about guest lectures?
+特別講義についてもっと知りたいです。|tokubetsu kōgi ni tsuite motto shiritai desu.|I would like to learn more about guest lectures.
+特別講義についてお話しできればと思います。|tokubetsu kōgi ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss guest lectures.
+研究発表について教えていただけますか。|kenkyū happyō ni tsuite oshiete itadakemasu ka?|Could you tell me about research presentations?
+研究発表についてもっと知りたいです。|kenkyū happyō ni tsuite motto shiritai desu.|I would like to learn more about research presentations.
+研究発表についてお話しできればと思います。|kenkyū happyō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss research presentations.
+共同授業について教えていただけますか。|kyōdō jugyō ni tsuite oshiete itadakemasu ka?|Could you tell me about joint classes?
+共同授業についてもっと知りたいです。|kyōdō jugyō ni tsuite motto shiritai desu.|I would like to learn more about joint classes.
+共同授業についてお話しできればと思います。|kyōdō jugyō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss joint classes.
+参加条件について教えていただけますか。|sanka jōken ni tsuite oshiete itadakemasu ka?|Could you tell me about participation requirements?
+参加条件についてもっと知りたいです。|sanka jōken ni tsuite motto shiritai desu.|I would like to learn more about participation requirements.
+参加条件についてお話しできればと思います。|sanka jōken ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss participation requirements.
+日程について教えていただけますか。|nittei ni tsuite oshiete itadakemasu ka?|Could you tell me about the schedule?
+日程についてもっと知りたいです。|nittei ni tsuite motto shiritai desu.|I would like to learn more about the schedule.
+日程についてお話しできればと思います。|nittei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the schedule.
+予算について教えていただけますか。|yosan ni tsuite oshiete itadakemasu ka?|Could you tell me about the budget?
+予算についてもっと知りたいです。|yosan ni tsuite motto shiritai desu.|I would like to learn more about the budget.
+予算についてお話しできればと思います。|yosan ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the budget.
+参加人数について教えていただけますか。|sanka ninzū ni tsuite oshiete itadakemasu ka?|Could you tell me about participant numbers?
+参加人数についてもっと知りたいです。|sanka ninzū ni tsuite motto shiritai desu.|I would like to learn more about participant numbers.
+参加人数についてお話しできればと思います。|sanka ninzū ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss participant numbers.
+役割分担について教えていただけますか。|yakuwari buntan ni tsuite oshiete itadakemasu ka?|Could you tell me about division of responsibilities?
+役割分担についてもっと知りたいです。|yakuwari buntan ni tsuite motto shiritai desu.|I would like to learn more about division of responsibilities.
+役割分担についてお話しできればと思います。|yakuwari buntan ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss division of responsibilities.
+インターンシップについて教えていただけますか。|intānshippu ni tsuite oshiete itadakemasu ka?|Could you tell me about internships?
+インターンシップについてもっと知りたいです。|intānshippu ni tsuite motto shiritai desu.|I would like to learn more about internships.
+インターンシップについてお話しできればと思います。|intānshippu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss internships.
+企業訪問について教えていただけますか。|kigyō hōmon ni tsuite oshiete itadakemasu ka?|Could you tell me about company visits?
+企業訪問についてもっと知りたいです。|kigyō hōmon ni tsuite motto shiritai desu.|I would like to learn more about company visits.
+企業訪問についてお話しできればと思います。|kigyō hōmon ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss company visits.
+現場実習について教えていただけますか。|genba jisshū ni tsuite oshiete itadakemasu ka?|Could you tell me about practical training?
+現場実習についてもっと知りたいです。|genba jisshū ni tsuite motto shiritai desu.|I would like to learn more about practical training.
+現場実習についてお話しできればと思います。|genba jisshū ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss practical training.
+学生の安全について教えていただけますか。|gakusei no anzen ni tsuite oshiete itadakemasu ka?|Could you tell me about student safety?
+学生の安全についてもっと知りたいです。|gakusei no anzen ni tsuite motto shiritai desu.|I would like to learn more about student safety.
+学生の安全についてお話しできればと思います。|gakusei no anzen ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss student safety.
+受け入れ体制について教えていただけますか。|ukeire taisei ni tsuite oshiete itadakemasu ka?|Could you tell me about arrangements for hosting participants?
+受け入れ体制についてもっと知りたいです。|ukeire taisei ni tsuite motto shiritai desu.|I would like to learn more about arrangements for hosting participants.
+受け入れ体制についてお話しできればと思います。|ukeire taisei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss arrangements for hosting participants.
+トヨタの歴史について教えていただけますか。|Toyota no rekishi ni tsuite oshiete itadakemasu ka?|Could you tell me about Toyota's history?
+トヨタの歴史についてもっと知りたいです。|Toyota no rekishi ni tsuite motto shiritai desu.|I would like to learn more about Toyota's history.
+トヨタの歴史についてお話しできればと思います。|Toyota no rekishi ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss Toyota's history.
+企業文化について教えていただけますか。|kigyō bunka ni tsuite oshiete itadakemasu ka?|Could you tell me about corporate culture?
+企業文化についてもっと知りたいです。|kigyō bunka ni tsuite motto shiritai desu.|I would like to learn more about corporate culture.
+企業文化についてお話しできればと思います。|kigyō bunka ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss corporate culture.
+人材育成について教えていただけますか。|jinzai ikusei ni tsuite oshiete itadakemasu ka?|Could you tell me about employee development?
+人材育成についてもっと知りたいです。|jinzai ikusei ni tsuite motto shiritai desu.|I would like to learn more about employee development.
+人材育成についてお話しできればと思います。|jinzai ikusei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss employee development.
+現地生産について教えていただけますか。|genchi seisan ni tsuite oshiete itadakemasu ka?|Could you tell me about local production?
+現地生産についてもっと知りたいです。|genchi seisan ni tsuite motto shiritai desu.|I would like to learn more about local production.
+現地生産についてお話しできればと思います。|genchi seisan ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss local production.
+海外事業について教えていただけますか。|kaigai jigyō ni tsuite oshiete itadakemasu ka?|Could you tell me about overseas operations?
+海外事業についてもっと知りたいです。|kaigai jigyō ni tsuite motto shiritai desu.|I would like to learn more about overseas operations.
+海外事業についてお話しできればと思います。|kaigai jigyō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss overseas operations.
+生産ラインについて教えていただけますか。|seisan rain ni tsuite oshiete itadakemasu ka?|Could you tell me about the production line?
+生産ラインについてもっと知りたいです。|seisan rain ni tsuite motto shiritai desu.|I would like to learn more about the production line.
+生産ラインについてお話しできればと思います。|seisan rain ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the production line.
+組立工程について教えていただけますか。|kumitate kōtei ni tsuite oshiete itadakemasu ka?|Could you tell me about the assembly process?
+組立工程についてもっと知りたいです。|kumitate kōtei ni tsuite motto shiritai desu.|I would like to learn more about the assembly process.
+組立工程についてお話しできればと思います。|kumitate kōtei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the assembly process.
+物流について教えていただけますか。|butsuryū ni tsuite oshiete itadakemasu ka?|Could you tell me about logistics?
+物流についてもっと知りたいです。|butsuryū ni tsuite motto shiritai desu.|I would like to learn more about logistics.
+物流についてお話しできればと思います。|butsuryū ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss logistics.
+安全管理について教えていただけますか。|anzen kanri ni tsuite oshiete itadakemasu ka?|Could you tell me about safety management?
+安全管理についてもっと知りたいです。|anzen kanri ni tsuite motto shiritai desu.|I would like to learn more about safety management.
+安全管理についてお話しできればと思います。|anzen kanri ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss safety management.
+品質検査について教えていただけますか。|hinshitsu kensa ni tsuite oshiete itadakemasu ka?|Could you tell me about quality inspection?
+品質検査についてもっと知りたいです。|hinshitsu kensa ni tsuite motto shiritai desu.|I would like to learn more about quality inspection.
+品質検査についてお話しできればと思います。|hinshitsu kensa ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss quality inspection.
+ジャストインタイムについて教えていただけますか。|jasuto in taimu ni tsuite oshiete itadakemasu ka?|Could you tell me about just-in-time?
+ジャストインタイムについてもっと知りたいです。|jasuto in taimu ni tsuite motto shiritai desu.|I would like to learn more about just-in-time.
+ジャストインタイムについてお話しできればと思います。|jasuto in taimu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss just-in-time.
+自働化について教えていただけますか。|jidōka ni tsuite oshiete itadakemasu ka?|Could you tell me about jidoka?
+自働化についてもっと知りたいです。|jidōka ni tsuite motto shiritai desu.|I would like to learn more about jidoka.
+自働化についてお話しできればと思います。|jidōka ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss jidoka.
+かんばんについて教えていただけますか。|kanban ni tsuite oshiete itadakemasu ka?|Could you tell me about kanban?
+かんばんについてもっと知りたいです。|kanban ni tsuite motto shiritai desu.|I would like to learn more about kanban.
+かんばんについてお話しできればと思います。|kanban ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss kanban.
+標準作業について教えていただけますか。|hyōjun sagyō ni tsuite oshiete itadakemasu ka?|Could you tell me about standardized work?
+標準作業についてもっと知りたいです。|hyōjun sagyō ni tsuite motto shiritai desu.|I would like to learn more about standardized work.
+標準作業についてお話しできればと思います。|hyōjun sagyō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss standardized work.
+ムダの削減について教えていただけますか。|muda no sakugen ni tsuite oshiete itadakemasu ka?|Could you tell me about waste reduction?
+ムダの削減についてもっと知りたいです。|muda no sakugen ni tsuite motto shiritai desu.|I would like to learn more about waste reduction.
+ムダの削減についてお話しできればと思います。|muda no sakugen ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss waste reduction.
+改善活動について教えていただけますか。|kaizen katsudō ni tsuite oshiete itadakemasu ka?|Could you tell me about improvement activities?
+改善活動についてもっと知りたいです。|kaizen katsudō ni tsuite motto shiritai desu.|I would like to learn more about improvement activities.
+改善活動についてお話しできればと思います。|kaizen katsudō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss improvement activities.
+問題解決について教えていただけますか。|mondai kaiketsu ni tsuite oshiete itadakemasu ka?|Could you tell me about problem solving?
+問題解決についてもっと知りたいです。|mondai kaiketsu ni tsuite motto shiritai desu.|I would like to learn more about problem solving.
+問題解決についてお話しできればと思います。|mondai kaiketsu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss problem solving.
+現地現物について教えていただけますか。|genchi genbutsu ni tsuite oshiete itadakemasu ka?|Could you tell me about going to see the actual situation?
+現地現物についてもっと知りたいです。|genchi genbutsu ni tsuite motto shiritai desu.|I would like to learn more about going to see the actual situation.
+現地現物についてお話しできればと思います。|genchi genbutsu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss going to see the actual situation.
+見える化について教えていただけますか。|mieruka ni tsuite oshiete itadakemasu ka?|Could you tell me about visual management?
+見える化についてもっと知りたいです。|mieruka ni tsuite motto shiritai desu.|I would like to learn more about visual management.
+見える化についてお話しできればと思います。|mieruka ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss visual management.
+再発防止について教えていただけますか。|saihatsu bōshi ni tsuite oshiete itadakemasu ka?|Could you tell me about recurrence prevention?
+再発防止についてもっと知りたいです。|saihatsu bōshi ni tsuite motto shiritai desu.|I would like to learn more about recurrence prevention.
+再発防止についてお話しできればと思います。|saihatsu bōshi ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss recurrence prevention.
+需要予測について教えていただけますか。|juyō yosoku ni tsuite oshiete itadakemasu ka?|Could you tell me about demand forecasting?
+需要予測についてもっと知りたいです。|juyō yosoku ni tsuite motto shiritai desu.|I would like to learn more about demand forecasting.
+需要予測についてお話しできればと思います。|juyō yosoku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss demand forecasting.
+在庫管理について教えていただけますか。|zaiko kanri ni tsuite oshiete itadakemasu ka?|Could you tell me about inventory management?
+在庫管理についてもっと知りたいです。|zaiko kanri ni tsuite motto shiritai desu.|I would like to learn more about inventory management.
+在庫管理についてお話しできればと思います。|zaiko kanri ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss inventory management.
+調達について教えていただけますか。|chōtatsu ni tsuite oshiete itadakemasu ka?|Could you tell me about procurement?
+調達についてもっと知りたいです。|chōtatsu ni tsuite motto shiritai desu.|I would like to learn more about procurement.
+調達についてお話しできればと思います。|chōtatsu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss procurement.
+供給リスクについて教えていただけますか。|kyōkyū risuku ni tsuite oshiete itadakemasu ka?|Could you tell me about supply risks?
+供給リスクについてもっと知りたいです。|kyōkyū risuku ni tsuite motto shiritai desu.|I would like to learn more about supply risks.
+供給リスクについてお話しできればと思います。|kyōkyū risuku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss supply risks.
+サプライヤーとの連携について教えていただけますか。|sapuraiyā to no renkei ni tsuite oshiete itadakemasu ka?|Could you tell me about supplier collaboration?
+サプライヤーとの連携についてもっと知りたいです。|sapuraiyā to no renkei ni tsuite motto shiritai desu.|I would like to learn more about supplier collaboration.
+サプライヤーとの連携についてお話しできればと思います。|sapuraiyā to no renkei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss supplier collaboration.
+経営戦略について教えていただけますか。|keiei senryaku ni tsuite oshiete itadakemasu ka?|Could you tell me about management strategy?
+経営戦略についてもっと知りたいです。|keiei senryaku ni tsuite motto shiritai desu.|I would like to learn more about management strategy.
+経営戦略についてお話しできればと思います。|keiei senryaku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss management strategy.
+長期的な目標について教えていただけますか。|chōkiteki na mokuhyō ni tsuite oshiete itadakemasu ka?|Could you tell me about long-term goals?
+長期的な目標についてもっと知りたいです。|chōkiteki na mokuhyō ni tsuite motto shiritai desu.|I would like to learn more about long-term goals.
+長期的な目標についてお話しできればと思います。|chōkiteki na mokuhyō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss long-term goals.
+意思決定について教えていただけますか。|ishi kettei ni tsuite oshiete itadakemasu ka?|Could you tell me about decision-making?
+意思決定についてもっと知りたいです。|ishi kettei ni tsuite motto shiritai desu.|I would like to learn more about decision-making.
+意思決定についてお話しできればと思います。|ishi kettei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss decision-making.
+国際協力について教えていただけますか。|kokusai kyōryoku ni tsuite oshiete itadakemasu ka?|Could you tell me about international cooperation?
+国際協力についてもっと知りたいです。|kokusai kyōryoku ni tsuite motto shiritai desu.|I would like to learn more about international cooperation.
+国際協力についてお話しできればと思います。|kokusai kyōryoku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss international cooperation.
+産学連携について教えていただけますか。|sangaku renkei ni tsuite oshiete itadakemasu ka?|Could you tell me about industry–university collaboration?
+産学連携についてもっと知りたいです。|sangaku renkei ni tsuite motto shiritai desu.|I would like to learn more about industry–university collaboration.
+産学連携についてお話しできればと思います。|sangaku renkei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss industry–university collaboration.
+双方のメリットについて教えていただけますか。|sōhō no meritto ni tsuite oshiete itadakemasu ka?|Could you tell me about benefits for both sides?
+双方のメリットについてもっと知りたいです。|sōhō no meritto ni tsuite motto shiritai desu.|I would like to learn more about benefits for both sides.
+双方のメリットについてお話しできればと思います。|sōhō no meritto ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss benefits for both sides.
+学生の成長について教えていただけますか。|gakusei no seichō ni tsuite oshiete itadakemasu ka?|Could you tell me about student development?
+学生の成長についてもっと知りたいです。|gakusei no seichō ni tsuite motto shiritai desu.|I would like to learn more about student development.
+学生の成長についてお話しできればと思います。|gakusei no seichō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss student development.
+企業のニーズについて教えていただけますか。|kigyō no nīzu ni tsuite oshiete itadakemasu ka?|Could you tell me about company needs?
+企業のニーズについてもっと知りたいです。|kigyō no nīzu ni tsuite motto shiritai desu.|I would like to learn more about company needs.
+企業のニーズについてお話しできればと思います。|kigyō no nīzu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss company needs.
+大学の強みについて教えていただけますか。|daigaku no tsuyomi ni tsuite oshiete itadakemasu ka?|Could you tell me about university strengths?
+大学の強みについてもっと知りたいです。|daigaku no tsuyomi ni tsuite motto shiritai desu.|I would like to learn more about university strengths.
+大学の強みについてお話しできればと思います。|daigaku no tsuyomi ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss university strengths.
+長期的な関係について教えていただけますか。|chōkiteki na kankei ni tsuite oshiete itadakemasu ka?|Could you tell me about a long-term relationship?
+長期的な関係についてもっと知りたいです。|chōkiteki na kankei ni tsuite motto shiritai desu.|I would like to learn more about a long-term relationship.
+長期的な関係についてお話しできればと思います。|chōkiteki na kankei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss a long-term relationship.
+提案書について教えていただけますか。|teiansho ni tsuite oshiete itadakemasu ka?|Could you tell me about the proposal?
+提案書についてもっと知りたいです。|teiansho ni tsuite motto shiritai desu.|I would like to learn more about the proposal.
+提案書についてお話しできればと思います。|teiansho ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the proposal.
+試験的なプログラムについて教えていただけますか。|shikenteki na puroguramu ni tsuite oshiete itadakemasu ka?|Could you tell me about a pilot program?
+試験的なプログラムについてもっと知りたいです。|shikenteki na puroguramu ni tsuite motto shiritai desu.|I would like to learn more about a pilot program.
+試験的なプログラムについてお話しできればと思います。|shikenteki na puroguramu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss a pilot program.
+実施時期について教えていただけますか。|jisshi jiki ni tsuite oshiete itadakemasu ka?|Could you tell me about implementation timing?
+実施時期についてもっと知りたいです。|jisshi jiki ni tsuite motto shiritai desu.|I would like to learn more about implementation timing.
+実施時期についてお話しできればと思います。|jisshi jiki ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss implementation timing.
+連絡方法について教えていただけますか。|renraku hōhō ni tsuite oshiete itadakemasu ka?|Could you tell me about communication methods?
+連絡方法についてもっと知りたいです。|renraku hōhō ni tsuite motto shiritai desu.|I would like to learn more about communication methods.
+連絡方法についてお話しできればと思います。|renraku hōhō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss communication methods.
+次回の会議について教えていただけますか。|jikai no kaigi ni tsuite oshiete itadakemasu ka?|Could you tell me about the next meeting?
+次回の会議についてもっと知りたいです。|jikai no kaigi ni tsuite motto shiritai desu.|I would like to learn more about the next meeting.
+次回の会議についてお話しできればと思います。|jikai no kaigi ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the next meeting.
+昼食について教えていただけますか。|chūshoku ni tsuite oshiete itadakemasu ka?|Could you tell me about lunch?
+昼食についてもっと知りたいです。|chūshoku ni tsuite motto shiritai desu.|I would like to learn more about lunch.
+昼食についてお話しできればと思います。|chūshoku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss lunch.
+懇親会について教えていただけますか。|konshinkai ni tsuite oshiete itadakemasu ka?|Could you tell me about a networking reception?
+懇親会についてもっと知りたいです。|konshinkai ni tsuite motto shiritai desu.|I would like to learn more about a networking reception.
+懇親会についてお話しできればと思います。|konshinkai ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss a networking reception.
+日本の文化について教えていただけますか。|Nihon no bunka ni tsuite oshiete itadakemasu ka?|Could you tell me about Japanese culture?
+日本の文化についてもっと知りたいです。|Nihon no bunka ni tsuite motto shiritai desu.|I would like to learn more about Japanese culture.
+日本の文化についてお話しできればと思います。|Nihon no bunka ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss Japanese culture.
+お土産について教えていただけますか。|omiyage ni tsuite oshiete itadakemasu ka?|Could you tell me about souvenirs?
+お土産についてもっと知りたいです。|omiyage ni tsuite motto shiritai desu.|I would like to learn more about souvenirs.
+お土産についてお話しできればと思います。|omiyage ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss souvenirs.
+訪問の記念写真について教えていただけますか。|hōmon no kinen shashin ni tsuite oshiete itadakemasu ka?|Could you tell me about a commemorative visit photo?
+訪問の記念写真についてもっと知りたいです。|hōmon no kinen shashin ni tsuite motto shiritai desu.|I would like to learn more about a commemorative visit photo.
+訪問の記念写真についてお話しできればと思います。|hōmon no kinen shashin ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss a commemorative visit photo.
+名古屋商科大学について教えていただけますか。|Nagoya shōka daigaku ni tsuite oshiete itadakemasu ka?|Could you tell me about NUCB?
+名古屋商科大学についてもっと知りたいです。|Nagoya shōka daigaku ni tsuite motto shiritai desu.|I would like to learn more about NUCB.
+名古屋商科大学についてお話しできればと思います。|Nagoya shōka daigaku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss NUCB.
+テキサス工科大学について教えていただけますか。|Tekisasu kōka daigaku ni tsuite oshiete itadakemasu ka?|Could you tell me about Texas Tech University?
+テキサス工科大学についてもっと知りたいです。|Tekisasu kōka daigaku ni tsuite motto shiritai desu.|I would like to learn more about Texas Tech University.
+テキサス工科大学についてお話しできればと思います。|Tekisasu kōka daigaku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss Texas Tech University.
+相互交流について教えていただけますか。|sōgo kōryū ni tsuite oshiete itadakemasu ka?|Could you tell me about reciprocal exchange?
+相互交流についてもっと知りたいです。|sōgo kōryū ni tsuite motto shiritai desu.|I would like to learn more about reciprocal exchange.
+相互交流についてお話しできればと思います。|sōgo kōryū ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss reciprocal exchange.
+共同プログラムについて教えていただけますか。|kyōdō puroguramu ni tsuite oshiete itadakemasu ka?|Could you tell me about a joint program?
+共同プログラムについてもっと知りたいです。|kyōdō puroguramu ni tsuite motto shiritai desu.|I would like to learn more about a joint program.
+共同プログラムについてお話しできればと思います。|kyōdō puroguramu ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss a joint program.
+今後の協力について教えていただけますか。|kongo no kyōryoku ni tsuite oshiete itadakemasu ka?|Could you tell me about future cooperation?
+今後の協力についてもっと知りたいです。|kongo no kyōryoku ni tsuite motto shiritai desu.|I would like to learn more about future cooperation.
+今後の協力についてお話しできればと思います。|kongo no kyōryoku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss future cooperation.
+トヨタ生産方式について教えていただけますか。|Toyota seisan hōshiki ni tsuite oshiete itadakemasu ka?|Could you tell me about the Toyota Production System?
+トヨタ生産方式についてもっと知りたいです。|Toyota seisan hōshiki ni tsuite motto shiritai desu.|I would like to learn more about the Toyota Production System.
+トヨタ生産方式についてお話しできればと思います。|Toyota seisan hōshiki ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss the Toyota Production System.
+工場見学について教えていただけますか。|kōjō kengaku ni tsuite oshiete itadakemasu ka?|Could you tell me about a factory tour?
+工場見学についてもっと知りたいです。|kōjō kengaku ni tsuite motto shiritai desu.|I would like to learn more about a factory tour.
+工場見学についてお話しできればと思います。|kōjō kengaku ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss a factory tour.
+学生向けの研修について教えていただけますか。|gakusei muke no kenshū ni tsuite oshiete itadakemasu ka?|Could you tell me about training for students?
+学生向けの研修についてもっと知りたいです。|gakusei muke no kenshū ni tsuite motto shiritai desu.|I would like to learn more about training for students.
+学生向けの研修についてお話しできればと思います。|gakusei muke no kenshū ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss training for students.
+教育への応用について教えていただけますか。|kyōiku e no ōyō ni tsuite oshiete itadakemasu ka?|Could you tell me about applications to education?
+教育への応用についてもっと知りたいです。|kyōiku e no ōyō ni tsuite motto shiritai desu.|I would like to learn more about applications to education.
+教育への応用についてお話しできればと思います。|kyōiku e no ōyō ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss applications to education.
+今後の連携について教えていただけますか。|kongo no renkei ni tsuite oshiete itadakemasu ka?|Could you tell me about future collaboration?
+今後の連携についてもっと知りたいです。|kongo no renkei ni tsuite motto shiritai desu.|I would like to learn more about future collaboration.
+今後の連携についてお話しできればと思います。|kongo no renkei ni tsuite ohanashi dekireba to omoimasu.|I hope we can discuss future collaboration.
